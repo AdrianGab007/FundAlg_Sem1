@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace S1_FA
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Solo tu puedes decidir que hacer con el tiempo que se te ha dado ...");
+            Console.ReadKey();
+        }
+    }
+}
